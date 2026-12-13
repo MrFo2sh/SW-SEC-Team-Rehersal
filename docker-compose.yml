@@ -1,0 +1,23 @@
+# All five apps at once: docker compose up -d --build
+# Each is published on this computer only (127.0.0.1), never on your network.
+services:
+  nimbus:
+    build: ./broken-5-ctfw-nimbus
+    ports: ["127.0.0.1:4001:4000"]
+    restart: unless-stopped
+  flux:
+    build: ./broken-5-ctfw-flux
+    ports: ["127.0.0.1:4002:4000"]
+    restart: unless-stopped
+  orbit:
+    build: ./broken-5-ctfw-orbit
+    ports: ["127.0.0.1:4003:4000"]
+    restart: unless-stopped
+  vertex:
+    build: ./broken-5-ctfw-vertex
+    ports: ["127.0.0.1:4004:4000"]
+    restart: unless-stopped
+  quill:
+    build: ./broken-5-ctfw-quill
+    ports: ["127.0.0.1:4005:4000"]
+    restart: unless-stopped

@@ -1,0 +1,11 @@
+{
+  "name": "sw-sec-team-rehearsal",
+  "private": true,
+  "description": "Five vulnerable web apps for practice: run with Docker, check flags with check-flag.js",
+  "type": "commonjs",
+  "scripts": {
+    "check": "node check-flag.js",
+    "progress": "node check-flag.js --progress"
+  },
+  "engines": { "node": ">=18" }
+}
